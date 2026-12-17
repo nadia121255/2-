@@ -1,0 +1,22 @@
+fun main() {
+        //Задание 1
+            println("Задание 1")
+            print("Введите секунды: ")
+            val input = readln().toLongOrNull()
+            if (input == null) {
+                return
+            }
+            val sec = input
+            val result = when {
+                sec <= 60L -> "Т2 практическая.ktолько что"
+                sec <= 3600L -> "${sec / 60} Минут назад"
+                sec <= 86400L -> "${sec / 3600} Часов назад"
+                sec <= 172800L -> "Вчера"
+                sec <= 259200L -> "Позавчера"
+                else -> "Давно"
+            }
+            println(result)
+        }
+
+
+
